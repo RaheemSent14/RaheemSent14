@@ -28,4 +28,5 @@ I keep production platforms running, current, and recoverable. At **Secnest**, a
 ---
 
 **Open to:** remote DevOps / Platform Engineering roles
+
 **Reach me:** [raheemsenteza@gmail.com](mailto:raheemsenteza@gmail.com) · [LinkedIn](https://www.linkedin.com/in/raheem-senteza-devops/) · [Hashnode](https://hashnode.com/@raheemsenteza14)
